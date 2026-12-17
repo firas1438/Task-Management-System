@@ -20,7 +20,7 @@ A task management platform backed by a fully automated CI/CD pipeline enabling a
 | Database         | MySQL, Prisma ORM |
 | Authentication   | JWT-based auth (access & refresh tokens) |
 | Containerization | Docker, Docker Compose |
-| Deployment       | Render, Vercel, Aiven |
+| Deployment       | Render, Vercel, TiDB Cloud |
 | CI/CD            | GitHub Actions |
 
 ## CI/CD Pipeline Overview
